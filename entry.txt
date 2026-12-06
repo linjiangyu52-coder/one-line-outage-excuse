@@ -1,0 +1,1 @@
+The health check kept passing because it was pinging staging, so production was down for forty minutes while the dashboard stayed calm.
